@@ -1,0 +1,275 @@
+functions touching the codec helpers: 43
+102aa77a size=54    lib/efiutils           W=1  R=0  offsets=0x440
+102aac10 size=1760  lib/efiutils           W=89 R=0  offsets=0x4a0,0xa80,0xa84,0xa88,0xa8c,0xb78,0xc80,0xc84,0xc88,0xd40,0xd44,0xd48,0xd4c,0xd50,0xd54,0xd58,0xd5c,0xd60,0xd64,0xd68,0xd6c,0xd70,0xd74,0xd78,0xd7c,  NON-IMMEDIATE-R0: 1
+      call@102aaf4f W r0<-?
+          102aaf3d orr.w    r2, r2, r7, lsl #3
+          102aaf41 orr.w    r2, r2, ip, lsl #2
+          102aaf45 orr.w    r2, r2, r6, lsl #1
+          102aaf49 orrs     r2, r1
+          102aaf4b orr      r1, r2, #0x100
+          102aaf4f bl       #0x102bf613
+102ab2fa size=122   lib/efiutils           W=4  R=0  offsets=  NON-IMMEDIATE-R0: 4
+      call@102ab341 W r0<-mov r0, fp
+          102ab32f add.w    r1, sb, r5, lsl #2
+          102ab333 add.w    r4, r1, sl
+          102ab337 ldrd     r6, r8, [r0, #8]
+          102ab33b orr.w    r1, r4, r7
+          102ab33f mov      r0, fp
+          102ab341 bl       #0x102bf613
+      call@102ab34d W r0<-mov r0, r6
+          102ab33f mov      r0, fp
+          102ab341 bl       #0x102bf613
+          102ab345 mov      r1, r6
+          102ab347 movw     r6, #0x43c
+          102ab34b mov      r0, r6
+          102ab34d bl       #0x102bf613
+      call@102ab359 W r0<-mov r0, fp
+          102ab34b mov      r0, r6
+          102ab34d bl       #0x102bf613
+          102ab351 adds     r4, r4, #1
+          102ab353 mov      r0, fp
+          102ab355 orr.w    r1, r4, r7
+          102ab359 bl       #0x102bf613
+      call@102ab361 W r0<-mov r0, r6
+          102ab353 mov      r0, fp
+          102ab355 orr.w    r1, r4, r7
+          102ab359 bl       #0x102bf613
+          102ab35d mov      r1, r8
+          102ab35f mov      r0, r6
+          102ab361 bl       #0x102bf613
+102ab374 size=98    lib/efiutils           W=2  R=1  offsets=  NON-IMMEDIATE-R0: 3
+      call@102ab38f W r0<-mov r0, r4
+          102ab383 beq      #0x102ab3c3
+          102ab385 cbz      r1, #0x102ab3d1
+          102ab387 movw     r4, #0x47c
+          102ab38b ldr      r1, [r6, #4]
+          102ab38d mov      r0, r4
+          102ab38f bl       #0x102bf613
+      call@102ab399 R r0<-mov r0, r4
+          102ab38d mov      r0, r4
+          102ab38f bl       #0x102bf613
+          102ab393 movs     r7, #1
+          102ab395 mov      r0, r4
+          102ab397 mov      r1, sp
+          102ab399 bl       #0x102bf617
+      call@102ab3ab W r0<-mov r0, r5
+          102ab39f tst      r0, r7
+          102ab3a1 bne      #0x102ab395
+          102ab3a3 ldr      r1, [r6]
+          102ab3a5 mov      r0, r5
+          102ab3a7 pop.w    {r3, r4, r5, r6, r7, lr}
+          102ab3ab b.w      #0x102bf613
+102ab3d6 size=234   lib/efiutils           W=8  R=0  offsets=0x404,0x408,0x480,0x4a4,0x4b0,0x4b4,0x4c4,0x4c8
+102ab4c0 size=36    lib/efiutils           W=1  R=0  offsets=0x440
+102bf410 size=42    lib/efiutils           W=1  R=1  offsets=  NON-IMMEDIATE-R0: 2
+      call@102bf421 R r0<-mov r0, r5
+          102bf415 movw     r5, #0x4f0
+          102bf419 movs     r0, #0
+          102bf41b mov      r1, sp
+          102bf41d str      r0, [sp]
+          102bf41f mov      r0, r5
+          102bf421 bl       #0x102bf617
+      call@102bf42f W r0<-mov r0, r5
+          102bf421 bl       #0x102bf617
+          102bf425 ldr      r0, [sp]
+          102bf427 cbz      r4, #0x102bf435
+          102bf429 and      r1, r0, #7
+          102bf42d mov      r0, r5
+          102bf42f bl       #0x102bf613
+102bf43a size=42    lib/efiutils           W=1  R=1  offsets=  NON-IMMEDIATE-R0: 2
+      call@102bf44b R r0<-mov r0, r5
+          102bf43f movw     r5, #0x4f0
+          102bf443 movs     r0, #0
+          102bf445 mov      r1, sp
+          102bf447 str      r0, [sp]
+          102bf449 mov      r0, r5
+          102bf44b bl       #0x102bf617
+      call@102bf459 W r0<-mov r0, r5
+          102bf44b bl       #0x102bf617
+          102bf44f ldr      r0, [sp]
+          102bf451 cbz      r4, #0x102bf45f
+          102bf453 and      r1, r0, #0xd
+          102bf457 mov      r0, r5
+          102bf459 bl       #0x102bf613
+102bf464 size=42    lib/efiutils           W=1  R=1  offsets=  NON-IMMEDIATE-R0: 2
+      call@102bf475 R r0<-mov r0, r5
+          102bf469 movw     r5, #0x4f0
+          102bf46d movs     r0, #0
+          102bf46f mov      r1, sp
+          102bf471 str      r0, [sp]
+          102bf473 mov      r0, r5
+          102bf475 bl       #0x102bf617
+      call@102bf483 W r0<-mov r0, r5
+          102bf475 bl       #0x102bf617
+          102bf479 ldr      r0, [sp]
+          102bf47b cbz      r4, #0x102bf489
+          102bf47d and      r1, r0, #0xe
+          102bf481 mov      r0, r5
+          102bf483 bl       #0x102bf613
+102bf48e size=42    lib/efiutils           W=1  R=1  offsets=  NON-IMMEDIATE-R0: 2
+      call@102bf49f R r0<-mov r0, r5
+          102bf493 movw     r5, #0x4f0
+          102bf497 movs     r0, #0
+          102bf499 mov      r1, sp
+          102bf49b str      r0, [sp]
+          102bf49d mov      r0, r5
+          102bf49f bl       #0x102bf617
+      call@102bf4ad W r0<-mov r0, r5
+          102bf49f bl       #0x102bf617
+          102bf4a3 ldr      r0, [sp]
+          102bf4a5 cbz      r4, #0x102bf4b3
+          102bf4a7 and      r1, r0, #0xb
+          102bf4ab mov      r0, r5
+          102bf4ad bl       #0x102bf613
+102bf4b8 size=10    lib/efiutils           W=0  R=1  offsets=0x4f0
+102bf4c4 size=36    lib/efiutils           W=1  R=0  offsets=0x454
+102bf4e8 size=38    lib/efiutils           W=1  R=0  offsets=0x454  NON-IMMEDIATE-R0: 1
+      call@102bf4eb O r0<-?
+          102bf4e9 push     {r4, lr}
+          102bf4eb bl       #0x102bf62d
+102bf50e size=26    lib/efiutils           W=1  R=0  offsets=0xc24  NON-IMMEDIATE-R0: 1
+      call@102bf519 O r0<-?
+          102bf50f push     {r4, lr}
+          102bf511 bl       #0x102bf4e9
+          102bf515 pop.w    {r4, lr}
+          102bf519 b.w      #0x102bf62d
+102bf51c size=10    lib/efiutils           W=1  R=0  offsets=0xc24
+102bf526 size=10    lib/efiutils           W=1  R=0  offsets=0x4fc
+102bf530 size=90    lib/efiutils           W=1  R=0  offsets=0xc00
+102bf612 size=4     lib/efiutils           W=1  R=0  offsets=  NON-IMMEDIATE-R0: 1
+      call@102bf613 W r0<-?
+          102bf613 b.w      #0x102bed05
+102bf616 size=4     lib/efiutils           W=0  R=1  offsets=  NON-IMMEDIATE-R0: 1
+      call@102bf617 R r0<-?
+          102bf617 b.w      #0x102bed0b
+102bf7d0 size=324   lib/efiutils           W=2  R=0  offsets=0x4b8,0xc00
+102bf91c size=56    lib/efiutils           W=5  R=0  offsets=0xbd0,0xbd4,0xbd8,0xbdc,0xbe0
+104d51fc size=106   services/network       W=0  R=0  offsets=  NON-IMMEDIATE-R0: 1
+      call@104d5235 O r0<-mov r0, sb
+          104d5229 mov      r1, sp
+          104d522b blx      r3
+          104d522d add.w    r1, sp, r6
+          104d5231 mov      r2, r6
+          104d5233 mov      r0, sb
+          104d5235 bl       #0x102bf61b
+104d5356 size=1252  services/network       W=0  R=0  offsets=
+104d5842 size=694   services/network       W=0  R=0  offsets=
+104d5af8 size=192   services/network       W=0  R=0  offsets=  NON-IMMEDIATE-R0: 1
+      call@104d5b01 O r0<-?
+          104d5af9 push.w   {r4, r5, r6, r7, r8, sb, lr}
+          104d5afd sub      sp, #0x2c
+          104d5aff mov      sb, r0
+          104d5b01 bl       #0x102bf62d
+104d5bb8 size=296   services/network       W=3  R=0  offsets=  NON-IMMEDIATE-R0: 3
+      call@104d5c19 W r0<-mov r0, r3
+          104d5c0f b        #0x104d5c35
+          104d5c11 lsls     r0, r5, #0x18
+          104d5c13 bpl      #0x104d5c93
+          104d5c15 mov      r1, r5
+          104d5c17 mov      r0, r3
+          104d5c19 bl       #0x102bf613
+      call@104d5c5d W r0<-mov r0, r7
+          104d5c51 ldrb     r4, [r5, #0x19]
+          104d5c53 stm      r1!, {r7}
+          104d5c55 bl       #0x104d636f
+          104d5c59 movs     r1, #0x80
+          104d5c5b mov      r0, r7
+          104d5c5d bl       #0x102bf613
+      call@104d5c77 W r0<-mov r0, r7
+          104d5c69 mov      r1, r5
+          104d5c6b add.w    r0, r4, #0x10
+          104d5c6f bl       #0x104d636f
+          104d5c73 movs     r1, #0x80
+          104d5c75 mov      r0, r7
+          104d5c77 bl       #0x102bf613
+104d5d8a size=82    services/network       W=0  R=0  offsets=
+104d5ddc size=96    services/network       W=0  R=0  offsets=
+104d5e3c size=86    services/network       W=0  R=0  offsets=
+104d5e92 size=90    services/network       W=0  R=0  offsets=
+104d5ef4 size=74    services/network       W=0  R=0  offsets=
+104d5f3e size=84    services/network       W=0  R=0  offsets=  NON-IMMEDIATE-R0: 1
+      call@104d5f43 O r0<-?
+          104d5f3f push     {r3, r4, r5, lr}
+          104d5f41 mov      r4, r0
+          104d5f43 bl       #0x102bf62d
+104d5f92 size=106   services/network       W=0  R=0  offsets=  NON-IMMEDIATE-R0: 1
+      call@104d5fa9 O r0<-mov r0, r5
+          104d5f9d mov      r5, r0
+          104d5f9f bl       #0x102bf63f
+          104d5fa3 cbz      r0, #0x104d5fa9
+          104d5fa5 mov      r0, r5
+          104d5fa7 pop      {r3, r4, r5, pc}
+          104d5fa9 bl       #0x102bf62d
+104d5ffc size=102   services/network       W=2  R=0  offsets=0x440,0xc24  NON-IMMEDIATE-R0: 1
+      call@104d6013 O r0<-mov r0, r4
+          104d6007 mov      r4, r0
+          104d6009 bl       #0x102bf63f
+          104d600d cbz      r0, #0x104d6013
+          104d600f mov      r0, r4
+          104d6011 pop      {r3, r4, r5, pc}
+          104d6013 bl       #0x102bf62d
+104d6062 size=88    services/network       W=0  R=0  offsets=  NON-IMMEDIATE-R0: 1
+      call@104d6067 O r0<-?
+          104d6063 push     {r3, r4, r5, lr}
+          104d6065 mov      r4, r0
+          104d6067 bl       #0x102bf62d
+104d60ba size=132   services/network       W=0  R=0  offsets=  NON-IMMEDIATE-R0: 1
+      call@104d60bf O r0<-?
+          104d60bb push     {r3, r4, r5, lr}
+          104d60bd mov      r4, r0
+          104d60bf bl       #0x102bf62d
+104d6152 size=124   services/network       W=0  R=0  offsets=  NON-IMMEDIATE-R0: 1
+      call@104d616b O r0<-mov r0, r4
+          104d615f mov      r4, r0
+          104d6161 bl       #0x102bf63f
+          104d6165 cbz      r0, #0x104d616b
+          104d6167 mov      r0, r4
+          104d6169 b        #0x104d5ead
+          104d616b bl       #0x102bf62d
+104d61ce size=206   services/network       W=0  R=0  offsets=  NON-IMMEDIATE-R0: 1
+      call@104d6253 O r0<-mov r0, r8
+          104d6243 movs     r1, #2
+          104d6245 mov      r0, r8
+          104d6247 bl       #0x102ab4df
+          104d624b bl       #0x102bf91d
+          104d624f bl       #0x102bf4c5
+          104d6253 bl       #0x102bf62d
+104d629c size=178   services/network       W=0  R=0  offsets=  NON-IMMEDIATE-R0: 2
+      call@104d62a5 O r0<-?
+          104d629d push     {r3, r4, r5, r6, r7, lr}
+          104d629f mov      r4, r2
+          104d62a1 mov      r5, r1
+          104d62a3 mov      r7, r0
+          104d62a5 bl       #0x102bf62d
+      call@104d62fd O r0<-mov r0, r5
+          104d62ed movs     r1, #2
+          104d62ef mov      r0, r5
+          104d62f1 bl       #0x102ab4df
+          104d62f5 bl       #0x102bf91d
+          104d62f9 bl       #0x102bf4c5
+          104d62fd bl       #0x102bf62d
+104ed5a2 size=98    modules/gen/0x104e     W=2  R=1  offsets=  NON-IMMEDIATE-R0: 3
+      call@104ed5bd W r0<-mov r0, r4
+          104ed5b1 beq      #0x104ed5f1
+          104ed5b3 cbz      r1, #0x104ed5ff
+          104ed5b5 movw     r4, #0x47c
+          104ed5b9 ldr      r1, [r6, #4]
+          104ed5bb mov      r0, r4
+          104ed5bd bl       #0x102bf613
+      call@104ed5c7 R r0<-mov r0, r4
+          104ed5bb mov      r0, r4
+          104ed5bd bl       #0x102bf613
+          104ed5c1 movs     r7, #1
+          104ed5c3 mov      r0, r4
+          104ed5c5 mov      r1, sp
+          104ed5c7 bl       #0x102bf617
+      call@104ed5d9 W r0<-mov r0, r5
+          104ed5cd tst      r0, r7
+          104ed5cf bne      #0x104ed5c3
+          104ed5d1 ldr      r1, [r6]
+          104ed5d3 mov      r0, r5
+          104ed5d5 pop.w    {r3, r4, r5, r6, r7, lr}
+          104ed5d9 b.w      #0x102bf613
+104ed604 size=238   modules/gen/0x104e     W=4  R=0  offsets=0x400,0x404,0x4a4,0x4d4
+1052ce86 size=106   modules/gen/0x1052     W=0  R=0  offsets=
+1052cef0 size=140   modules/gen/0x1052     W=0  R=0  offsets=

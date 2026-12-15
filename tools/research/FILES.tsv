@@ -1,0 +1,7 @@
+path	bytes	date	first comment	non-stdlib imports	flags
+coord-check/assemble_video.py	1777	2026-12-04	Coordinator: assemble the video round report = head + four agent reports verbatim. usage: python -I -B -X utf8 assemble_video.py <head.md> <out.md> <base dir>		
+coord-check/xref_indirect.py	1534	2026-12-04	Coordinator check: functions that call the codec helpers INDIRECTLY (blx rN with the helper	capstone	
+d1-dec-sdk/dis.py	645	2026-12-04	Disassemble range of z50-eg-stock.bin. Usage: dis.py <bin> <base_hex> <start_hex> <end_hex> <mode arm/thumb>	capstone	FWREF
+d1-dec-sdk/lit.py	557	2026-12-04	Dump words from firmware. Usage: lit.py <bin> <base_hex> <start_hex> <count>		
+d1-dec-sdk/scanlit.py	512	2026-12-04	Find 32-bit little-endian word occurrences in bin. Usage: scanlit.py <bin> <base_hex> <word_hex>		
+d1-dec-sdk/scanstr.py	576	2026-12-04	Scan ASCII strings in bin. Usage: scanstr.py <bin> <base_hex> <pattern>		

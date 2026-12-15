@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Local run outputs (never commit dumps taken from a live camera here)
+out/
+*.jsonl
+snapshots/
+*.BIN
+*.bin.payload
+
+# Large captured material (files stay outside the repo; only SHA-256 + summaries)
+*.MOV
+*.MP4.orig
+*.mov
+
+# Editor / OS noise
+Thumbs.db
+.DS_Store
+*.swp
