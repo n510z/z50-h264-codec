@@ -55,7 +55,7 @@ obtained on the camera (≈2.1 fps against 29.97 of the stock firmware) —
 | [docs/encoder-protocol.md](docs/encoder-protocol.md) | **Encoder**: the C 2.60 recording driver — functions, registers, IRQ 110, poll-loops "wait for clear" semantics, the 8-byte NAL record format, the ~1.28–1.31 M macroblocks/s budget, a live 4K30 recording (STAGE11) |
 | [docs/decoder-protocol.md](docs/decoder-protocol.md) | **Decoder**: the stateful protocol, AnnexB in, NV12M out, 43 accessor functions, IRQ = SPI 78, no codec firmware upload, the display L-layer registers |
 | [docs/display-video-path.md](docs/display-video-path.md) | **Frame path to the screen**: the display video layer (LCH 0x20144000), zero-copy, what changes in our UI, cross-references to z50-linux |
-| [docs/emulation-model.md](docs/emulation-model.md) | **Emulation**: the abaeyens `expeed6_h264.c` model + 3 mandatory port fixes, the host stand, qemu-bench (a real encoder), WonderLantern EXPEED 7 |
+| [docs/emulation-model.md](docs/emulation-model.md) | **Emulation**: the abaeyens [`expeed6_h264.c`](model/expeed6_h264.c) model + 3 mandatory port fixes, the host stand, qemu-bench (a real encoder), WonderLantern EXPEED 7 |
 | [docs/vendor-survey.md](docs/vendor-survey.md) | No ready Linux driver found in the surveyed sources. |
 | [docs/codec-snap.md](docs/codec-snap.md) | **CODECSNAP**: the mandatory read-only stock-firmware codec snapshot before writing a driver — sections A–E spec |
 | [docs/roadmap.md](docs/roadmap.md) | **Roadmap**: steps 0–8 toward "YouTube on the camera", browser-no/client-yes strategy, sound as a separate driver |
@@ -100,7 +100,7 @@ evidence/ bench_run.txt         — host-stand run log (1080p and 4K, byte-for-b
   YCbCr 4:2:0 8-bit, two planes (NV12M-equivalent), width aligned to 128, lines to 32. If the
   frame matches the screen size, the display scans the codec bank directly (**zero-copy**).
 - **No codec firmware upload**: the base 0x24070000 occurs exactly once in the image; the 43
-  consumer functions are listed in `tools/xref_codec3.txt`; only 34 16-bit parameters are
+  consumer functions are listed in [`tools/xref_codec3.txt`](tools/xref_codec3.txt); only 34 16-bit parameters are
   written into the block, not a program [STATIC]. This makes a Linux driver much simpler.
 - The [December 4 survey](docs/vendor-survey.md) found no ready driver in the sampled trees. Later [custom driver and player tests](https://github.com/n510z/z50-linux/blob/main/docs/dec2026/4K-PLAYBACK.md) ran on the camera.
 - **A QEMU encoder model already matches the driver** (IRQ 110, status/ACK, banks, NAL rings):
@@ -142,8 +142,8 @@ Files that carry another license keep it and are not relicensed:
 
 | Files | License | Origin |
 | --- | --- | --- |
-| `model/expeed6_h264.c` (the header is kept) | GPL-2.0-or-later | © 2026 Arne Baeyens, `abaeyens/qemu-expeed` |
-| `tools/h264_port.c` — derived from the same model | GPL-2.0-or-later | `abaeyens/qemu-expeed` |
+| [`model/expeed6_h264.c`](model/expeed6_h264.c) (the header is kept) | GPL-2.0-or-later | © 2026 Arne Baeyens, `abaeyens/qemu-expeed` |
+| [`tools/h264_port.c`](tools/h264_port.c) — derived from the same model | GPL-2.0-or-later | `abaeyens/qemu-expeed` |
 
 The other third-party parts keep their own licenses (listed above with references
 in the corresponding documents). Nikon firmware binaries are never part of this

@@ -11,8 +11,8 @@
 исходники, **[QEMU]** эмулятор, **[WEB]** веб (все URL открыты 2026-12-04), **[HYP]** гипотеза.
 Ничего не запускалось и не скачивалось; только чтение локальных деревьев и веб.
 
-Контекст предыдущих отчётов: `..\..\2026-12-04-Z50-H264-PLAYBACK-RU.md` (драйвер H.264 Z50 в EG),
-`..\..\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md` (модель кодера abaeyens, WonderLantern EXPEED 7).
+Контекст предыдущих отчётов: [`..\..\2026-12-04-Z50-H264-PLAYBACK-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-Z50-H264-PLAYBACK-RU.md) (драйвер H.264 Z50 в EG),
+[`..\..\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md) (модель кодера abaeyens, WonderLantern EXPEED 7).
 
 ---
 
@@ -91,7 +91,7 @@
   и блок gadget) — UVC-gadget транслирует живой кадр наружу.
 - Defconfig-семейство: `cxd90057_{set,ice,ipv4,nfs}_{fpu,set}_defconfig` — 8 вариантов;
   FPGA/FVP/QEMU-варианты DTS (`fvp.dts`, `qemu.dts`) — Sony сама эмулирует своё ядро в QEMU/FVP [CAM].
-- Память (по `README.md` ILCE-7M4-RE, из `/proc/iomem` живой камеры): System RAM `0x4_00000000`,
+- Память (по [`README.md`](README.md) ILCE-7M4-RE, из `/proc/iomem` живой камеры): System RAM `0x4_00000000`,
   ctrlreg `f7000000`, eSRAM `fe000000` (16M), BootROM `ffff0000` (таблица скремблирования ключей
   на `ffff_b800`); eMMC зашифрован **AES-XTS** без подписи; секретный UART-бутлоадер в BootROM.
 - Формат разделов eMMC — SDM2: `block/partitions/sdm2_partition_table.h`
@@ -118,7 +118,7 @@ CMA/reserved-memory).
   нативным меню» — то есть у новых BIONZ XR расширяемость идёт **через инъекцию в главный
   RTOS-процесс**, не через Linux [CAM].
 - Sony-эмуляторы (`bionz-x-research`, `cokeenet_zve10-qemu`, `Lincan19540_--_fx30-*`) разобраны в
-  прошлом раунде (`..\..\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md` §4.1): до кодека/записи никто
+  прошлом раунде ([`..\..\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md) §4.1): до кодека/записи никто
   не дошёл; полезен только шаблон `bionz_jpeg.c` «регистры + память гостя + кодек на хосте + IRQ».
 
 ---
@@ -137,7 +137,7 @@ CMA/reserved-memory).
 ### 2.2. Fenestra Z8 (PIPA12344_Fenestra-Z8-C311-source) — RTOS-платформа расширений
 
 - Ядро: платформа модулей для Z8 C3.11: модули из папки `FENESTRA/` на карте, WLM-SDK,
-  `docs/architecture.md`: слои Core/Common-native/Platform-profile/Modules/Host-tools;
+  [`docs/architecture.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-11-24-socionext-lcd/a2-emulator/ext/RdWing_z8-qemu/docs/architecture.md): слои Core/Common-native/Platform-profile/Modules/Host-tools;
   **реестр привязок** (`bindings`) с ABI/версией/адресом/эталонными байтами прошивки; именованные
   сервисы (`camera.display.scene`, `camera.video.h265`); UI-объекты PAGE/ACTION/SWITCH/… через
   нативный композитор; паника/отладка по USB. Лицензия ядра **CC BY-NC-SA 4.0** (код брать
@@ -169,10 +169,10 @@ CMA/reserved-memory).
   (комментарий про муксер: «Omitting it lets the mux overwrite VCL bytes at +7») [QEMU].
 - Значение для нас: (а) образец конечного автомата драйвера декодера с двумя банками кадров —
   **ровно та же схема «два входных буфера», что видна в драйвере Z50** (`DECEVENT_H264BUFFER0/1_EMPTY`,
-  отчёт `..\..\2026-12-04-Z50-H264-PLAYBACK-RU.md`); (б) приём «реальный битстрим гостя → декодер
+  отчёт [`..\..\2026-12-04-Z50-H264-PLAYBACK-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-Z50-H264-PLAYBACK-RU.md)); (б) приём «реальный битстрим гостя → декодер
   на хосте → готовые плоскости в ОЗУ гостя → IRQ» для проверки нашего playback-тракта в QEMU;
   (в) сами регистры Wave5 к нашему блоку `0x24070000` отношения не имеют (другое поколение).
-- Сравнение с EXPEED 6-моделью abaeyens (`..\..\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md` §3):
+- Сравнение с EXPEED 6-моделью abaeyens ([`..\..\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md) §3):
   протоколы различны (у Wave5 — FIO-рукопожатие и command-queue, у EXPEED 6 — статус/ACK `0xC28/0xC30`
   и NAL-кольца), но общий скелет «кадры по адресам из регистров + IRQ + счётчик готовых» общий.
 
@@ -358,7 +358,7 @@ Ricoh видеотракт (сенсор→ISP→кодек→LCD) в RTOS — �
 
 Ограничения нашего тракта: 2 x A7 без NEON, soft-float, CONFIG_MEDIA_SUPPORT/DRM выключены,
 UI = Go+Xvfb→YYUV в OSD0 (GR-слой), VLC — программно, декодер в EG (RTOS-сторона,
-`..\..\2026-12-04-Z50-H264-PLAYBACK-RU.md`).
+[`..\..\2026-12-04-Z50-H264-PLAYBACK-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-Z50-H264-PLAYBACK-RU.md)).
 
 **Топ-3 переносимых куска:**
 
@@ -498,7 +498,7 @@ UI = Go+Xvfb→YYUV в OSD0 (GR-слой), VLC — программно, дек�
   утверждается, прямыми уликами не подтверждено — [HYP])
 - Phase One IQ4 Linux (обсуждение GPL-исходников): https://www.getdpi.com/forum/index.php?threads/phase-one-iq4-linux-source-code.73315/page-2
 - Samsung NX (первоисточники из локального README): https://www.dpreview.com/forums/thread/3964253
-- (Контекст из прошлого раунда: модели кодера EXPEED 6/7 — см. `..\..\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md` §9.)
+- (Контекст из прошлого раунда: модели кодера EXPEED 6/7 — см. [`..\..\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md) §9.)
 
 ## Первоисточники
 

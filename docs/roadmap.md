@@ -85,4 +85,4 @@ core [EST]); the integer `aac_fixed` or Opus is cheaper.
 5. The sound path: start with stock reads (the block base, the I2C codec), decide after.
 6. A decoder model in the emulator — optional (requires permission to edit the emulator).
 7. Download OpenIPC/qemu-bench — only needed for a real encoder in QEMU
-   ([emulation-model.md](emulation-model.md) `4).
+   ([emulation-model.md, §4](emulation-model.md#4-qemu-bench--a-real-encoder-verified-online-not-downloaded)).

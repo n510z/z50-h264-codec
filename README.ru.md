@@ -51,7 +51,7 @@ CODECSNAP ещё **не написаны** (PLANNED); из штатной сре
 | [docs/encoder-protocol.ru.md](docs/encoder-protocol.ru.md) | **Энкодер**: драйвер записи C 2.60 — функции, регистры, IRQ 110, семантика опроса «ждать сброса», формат записи NAL, бюджет ~1,28–1,31 млн макроблоков/с, живая запись 4K30 (STAGE11) |
 | [docs/decoder-protocol.ru.md](docs/decoder-protocol.ru.md) | **Декодер**: stateful-протокол, AnnexB на входе, NV12M на выходе, 43 функции доступа, IRQ = SPI 78, отсутствие загрузки микропрограммы, регистры L-слоя |
 | [docs/display-video-path.ru.md](docs/display-video-path.ru.md) | **Путь кадра на экран**: видео-слой дисплея (LCH 0x20144000), zero-copy, что менять в нашем UI, кросс-ссылки на z50-linux |
-| [docs/emulation-model.ru.md](docs/emulation-model.ru.md) | **Эмуляция**: модель abaeyens `expeed6_h264.c` + 3 обязательные правки, хост-стенд, qemu-bench (настоящий энкодер), WonderLantern EXPEED 7 |
+| [docs/emulation-model.ru.md](docs/emulation-model.ru.md) | **Эмуляция**: модель abaeyens [`expeed6_h264.c`](model/expeed6_h264.c) + 3 обязательные правки, хост-стенд, qemu-bench (настоящий энкодер), WonderLantern EXPEED 7 |
 | [docs/vendor-survey.ru.md](docs/vendor-survey.ru.md) | В просмотренных исходниках готового Linux-драйвера не нашли. |
 | [docs/codec-snap.ru.md](docs/codec-snap.ru.md) | **CODECSNAP**: обязательный read-only снимок кодека в стоке перед записью драйвера — спецификация секций A–E |
 | [docs/roadmap.ru.md](docs/roadmap.ru.md) | **Дорожная карта**: шаги 0–8 до «YouTube на камере», стратегия браузер-нет/клиент-да, звук — отдельный драйвер |
@@ -95,7 +95,7 @@ evidence/ bench_run.txt         — журнал прогона хост-сте�
   две плоскости (NV12M-эквивалент), ширина выровнена на 128, строки на 32. Если кадр равен
   экрану — дисплей сканирует банк кодека напрямую (**zero-copy**).
 - **Микропрограмму в кодек никто не грузит**: база 0x24070000 встречается в образе ровно один
-  раз; 43 функции-потребителя перечислены в `tools/xref_codec3.txt`; в кодек пишутся 34
+  раз; 43 функции-потребителя перечислены в [`tools/xref_codec3.txt`](tools/xref_codec3.txt); в кодек пишутся 34
   16-битных параметра, не программа [STATIC]. Это резко упрощает Linux-драйвер.
 - В [изученных деревьях](docs/vendor-survey.ru.md) на 4 декабря готовый драйвер кодека не нашли. Последующие [тесты своего драйвера и плеера](https://github.com/n510z/z50-linux/blob/main/docs/dec2026/4K-PLAYBACK.ru.md) прошли на камере.
 - **QEMU-модель энкодера готова** и совпадает с драйвером по протоколу (IRQ 110, статус/ACK,
@@ -137,8 +137,8 @@ OpenIPC/qemu-bench.
 
 | Файлы | Лицензия | Происхождение |
 | --- | --- | --- |
-| `model/expeed6_h264.c` (заголовок сохранён) | GPL-2.0-or-later | © 2026 Arne Baeyens, `abaeyens/qemu-expeed` |
-| `tools/h264_port.c` — производная от той же модели | GPL-2.0-or-later | `abaeyens/qemu-expeed` |
+| [`model/expeed6_h264.c`](model/expeed6_h264.c) (заголовок сохранён) | GPL-2.0-or-later | © 2026 Arne Baeyens, `abaeyens/qemu-expeed` |
+| [`tools/h264_port.c`](tools/h264_port.c) — производная от той же модели | GPL-2.0-or-later | `abaeyens/qemu-expeed` |
 
 Остальные сторонние части сохраняют свои лицензии (перечислены выше, ссылки в
 соответствующих документах). Прошивка Nikon в репозиторий не входит.

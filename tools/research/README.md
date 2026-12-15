@@ -2,7 +2,7 @@
 
 [Русская версия](README.ru.md)
 
-Supporting scripts of the video-playback research series of 2026-12-04 on the decoder and vendor solutions: the cross-reference cross-check and the assembly of the merged series report (`coord-check/`) and a set of simple firmware-image parsing helpers used while studying the decoder SDK (`d1-dec-sdk/`). The series conclusions are described in the documents and evidence of this repository — see the map in [`../README.md`](../README.md) (`docs/decoder-protocol`, `docs/vendor-survey`, `evidence/`).
+Supporting scripts of the video-playback research series of 2026-12-04 on the decoder and vendor solutions: the cross-reference cross-check and the assembly of the merged series report ([`coord-check/`](coord-check/)) and a set of simple firmware-image parsing helpers used while studying the decoder SDK ([`d1-dec-sdk/`](d1-dec-sdk/)). The series conclusions are described in the documents and evidence of this repository — see the map in [`../README.md`](../README.md) (`docs/decoder-protocol`, `docs/vendor-survey`, [`evidence/`](../../evidence/)).
 
 ## Files
 
@@ -10,12 +10,12 @@ Inventory source: `FILES.tsv` (path | bytes | date | first comment | non-stdlib 
 
 | File | Bytes | What it does (from its first comment) |
 |---|---|---|
-| `coord-check/assemble_video.py` | 1 777 | assembles the merged report of the series: head + the reports of the four sub-investigations verbatim |
-| `coord-check/xref_indirect.py` | 1 534 | cross-check: functions that call the codec helpers indirectly (`blx rN` through a register) |
-| `d1-dec-sdk/dis.py` | 645 | disassembles a range of `z50-eg-stock.bin` (base, start, end, arm/thumb mode) |
-| `d1-dec-sdk/lit.py` | 557 | dumps words from the firmware image (base, start, count) |
-| `d1-dec-sdk/scanlit.py` | 512 | finds occurrences of a 32-bit little-endian word in the image |
-| `d1-dec-sdk/scanstr.py` | 576 | scans ASCII strings in the image for a pattern |
+| [`coord-check/assemble_video.py`](coord-check/assemble_video.py) | 1 777 | assembles the merged report of the series: head + the reports of the four sub-investigations verbatim |
+| [`coord-check/xref_indirect.py`](coord-check/xref_indirect.py) | 1 534 | cross-check: functions that call the codec helpers indirectly (`blx rN` through a register) |
+| [`d1-dec-sdk/dis.py`](d1-dec-sdk/dis.py) | 645 | disassembles a range of `z50-eg-stock.bin` (base, start, end, arm/thumb mode) |
+| [`d1-dec-sdk/lit.py`](d1-dec-sdk/lit.py) | 557 | dumps words from the firmware image (base, start, count) |
+| [`d1-dec-sdk/scanlit.py`](d1-dec-sdk/scanlit.py) | 512 | finds occurrences of a 32-bit little-endian word in the image |
+| [`d1-dec-sdk/scanstr.py`](d1-dec-sdk/scanstr.py) | 576 | scans ASCII strings in the image for a pattern |
 
 ## How to run
 

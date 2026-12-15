@@ -8,8 +8,8 @@ Date: 2026-12-04. The owner's question: how Linux worked with video (the hardwar
 Markers: **[CAM]** read in local code, **[CODE]** our code/configs, **[SDK]** vendor sources, **[QEMU]** emulator, **[WEB]** web (all URLs opened 2026-12-04), **[HYP]** hypothesis.
 Nothing was executed or downloaded; only reading of the local trees and the web.
 
-Context of the previous reports: `..\..\2026-12-04-Z50-H264-PLAYBACK-RU.md` (the H.264 driver of the Z50 in EG),
-`..\..\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md` (the abaeyens encoder model, WonderLantern EXPEED 7).
+Context of the previous reports: [`..\..\2026-12-04-Z50-H264-PLAYBACK-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-Z50-H264-PLAYBACK-RU.md) (the H.264 driver of the Z50 in EG),
+[`..\..\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md) (the abaeyens encoder model, WonderLantern EXPEED 7).
 
 ---
 
@@ -88,7 +88,7 @@ Repositories: `DavidBuchanan314_--_Sony-ILCE-7M4-Linux` (GPL-2.0) and
   and the gadget block) — the UVC gadget streams the live frame outward.
 - Defconfig family: `cxd90057_{set,ice,ipv4,nfs}_{fpu,set}_defconfig` — 8 variants;
   the FPGA/FVP/QEMU DTS variants (`fvp.dts`, `qemu.dts`) — Sony itself emulates its kernel in QEMU/FVP [CAM].
-- Memory (per the `README.md` of ILCE-7M4-RE, from `/proc/iomem` of a live camera): System RAM `0x4_00000000`,
+- Memory (per the [`README.md`](README.md) of ILCE-7M4-RE, from `/proc/iomem` of a live camera): System RAM `0x4_00000000`,
   ctrlreg `f7000000`, eSRAM `fe000000` (16M), BootROM `ffff0000` (the key scrambling table
   at `ffff_b800`); the eMMC is encrypted with **AES-XTS** without a signature; a secret UART bootloader in the BootROM.
 - The eMMC partition format — SDM2: `block/partitions/sdm2_partition_table.h`
@@ -114,7 +114,7 @@ for the codec through a specialized address translator — CMA/reserved-memory c
   a native menu" — i.e. in the new BIONZ XR, extensibility goes **through injection into the main
   RTOS process**, not through Linux [CAM].
 - The Sony emulators (`bionz-x-research`, `cokeenet_zve10-qemu`, `Lincan19540_--_fx30-*`) were analyzed in
-  the previous research series (`..\..\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md` §4.1): nobody reached the codec/recording;
+  the previous research series ([`..\..\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md) §4.1): nobody reached the codec/recording;
   only the `bionz_jpeg.c` template "registers + guest memory + a codec on the host + IRQ" is useful.
 
 ---
@@ -132,7 +132,7 @@ for the codec through a specialized address translator — CMA/reserved-memory c
 ### 2.2. Fenestra Z8 (PIPA12344_Fenestra-Z8-C311-source) — an RTOS platform for extensions
 
 - The core: a module platform for the Z8 C3.11: modules from the `FENESTRA/` folder on the card, a WLM SDK,
-  `docs/architecture.md`: the layers Core/Common-native/Platform-profile/Modules/Host-tools;
+  [`docs/architecture.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-11-24-socionext-lcd/a2-emulator/ext/RdWing_z8-qemu/docs/architecture.md): the layers Core/Common-native/Platform-profile/Modules/Host-tools;
   a **binding registry** (`bindings`) with the ABI/version/address/reference firmware bytes; named
   services (`camera.display.scene`, `camera.video.h265`); PAGE/ACTION/SWITCH/… UI objects through
   the native composer; panic/debugging over USB. The core's license is **CC BY-NC-SA 4.0** (the code must not be taken),
@@ -164,10 +164,10 @@ for the codec through a specialized address translator — CMA/reserved-memory c
   (the comment about the muxer: "Omitting it lets the mux overwrite VCL bytes at +7") [QEMU].
 - The significance for us: (a) a sample of the decoder-driver state machine with two frame banks —
   **exactly the same "two input buffers" scheme that is visible in the Z50 driver** (`DECEVENT_H264BUFFER0/1_EMPTY`,
-  the report `..\..\2026-12-04-Z50-H264-PLAYBACK-RU.md`); (b) the technique "a real guest bitstream → a decoder
+  the report [`..\..\2026-12-04-Z50-H264-PLAYBACK-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-Z50-H264-PLAYBACK-RU.md)); (b) the technique "a real guest bitstream → a decoder
   on the host → finished planes in the guest RAM → IRQ" for testing our playback pipeline in QEMU;
   (c) the Wave5 registers themselves have no relation to our `0x24070000` block (a different generation).
-- Comparison with the abaeyens EXPEED 6 model (`..\..\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md` §3):
+- Comparison with the abaeyens EXPEED 6 model ([`..\..\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md) §3):
   the protocols differ (Wave5 has the FIO handshake and a command queue, EXPEED 6 has the status/ACK `0xC28/0xC30`
   and NAL rings), but the common skeleton "frames at addresses taken from registers + IRQ + a ready counter" is common.
 
@@ -351,7 +351,7 @@ camera [CAM]:
 
 The constraints of our pipeline: 2 x A7 without NEON, soft-float, CONFIG_MEDIA_SUPPORT/DRM disabled,
 UI = Go+Xvfb→YYUV into OSD0 (the GR layer), VLC — in software, the decoder in EG (the RTOS side,
-`..\..\2026-12-04-Z50-H264-PLAYBACK-RU.md`).
+[`..\..\2026-12-04-Z50-H264-PLAYBACK-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-Z50-H264-PLAYBACK-RU.md)).
 
 **Top-3 portable pieces:**
 
@@ -491,7 +491,7 @@ of `m10v_multimedia_server` — the same line as the GR IV `snrtos*@0` + `driver
   not confirmed by direct evidence — [HYP])
 - Phase One IQ4 Linux (a discussion of the GPL sources): https://www.getdpi.com/forum/index.php?threads/phase-one-iq4-linux-source-code.73315/page-2
 - Samsung NX (the primary sources from the local README): https://www.dpreview.com/forums/thread/3964253
-- (Context from the previous research series: the EXPEED 6/7 encoder models — see `..\..\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md` §9.)
+- (Context from the previous research series: the EXPEED 6/7 encoder models — see [`..\..\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md) §9.)
 
 ## Provenance
 
