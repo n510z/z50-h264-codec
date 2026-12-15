@@ -78,7 +78,7 @@ DSB → LIBCTL (the switch happens on VSYNC) → RPGEN ON.
 
 ## Provenance
 
-workspace: Z:\proshivka\линукс\out\linux-r98-responsive\src\lcd_sequence.txt (the LCD replay
-log), Z:\proshivka\линукс\out\h264-stock-trace\ (SNAKE.NKA, uhd-fixture). The vendor SDK files
+workspace: Z:\proshivka\линукс\out\linux-r98-responsive\src\lcd_sequence.txt (local only) (the LCD replay
+log), [`Z:\proshivka\линукс\out\h264-stock-trace\`](https://github.com/n510z/z50-linux/tree/main/out/h264-stock-trace) (SNAKE.NKA, uhd-fixture). The vendor SDK files
 `fj\disp\src\disp.c`, `__jdsdisp_lch.h` are quoted from the Nikon SDK sources mirror in the
 workspace.

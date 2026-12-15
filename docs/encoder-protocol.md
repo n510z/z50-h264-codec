@@ -166,4 +166,4 @@ writes, RAM reads only; the workspace source is listed under "Provenance").
   do not build plans on it).
 ## Provenance
 
-workspace: Z:\proshivka\zf-research\STAGE11-RECORDING-HARDWARE-RU.md (the STAGE11 live-recording test, 2026-11-13).
+workspace: [`zf-research/STAGE11-RECORDING-HARDWARE-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/zf-research/STAGE11-RECORDING-HARDWARE-RU.md) (the STAGE11 live-recording test, 2026-11-13).

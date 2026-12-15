@@ -162,4 +162,4 @@ Wave5 models (EXPEED 7) and the SDK.
 - The meaning of "FELST" (0xBD0-0xBE0) — not decoded.
 ## Provenance
 
-workspace: Z:\proshivka\isledovania\2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md (the summary of the video-playback research series, Part I verbatim); Z:\proshivka\mv10\evidence\irq-name-table-z50-z6-z30.txt (the IRQ name table).
+workspace: [`isledovania/2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md) (the summary of the video-playback research series, Part I verbatim); [`mv10/evidence/irq-name-table-z50-z6-z30.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/irq-name-table-z50-z6-z30.txt) (the IRQ name table).

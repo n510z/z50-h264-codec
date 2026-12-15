@@ -2,7 +2,7 @@
 
 [English version](d3-sony-others-report.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\isledovania\2026-12-04-video-playback\d3-sony-others\REPORT-RU.md, 2026-12-04.
+> Архивный документ. Первоисточник: [`Z:\proshivka\isledovania\2026-12-04-video-playback\d3-sony-others\REPORT-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-video-playback/d3-sony-others/REPORT-RU.md), 2026-12-04.
 
 
 Дата: 2026-12-04. Вопрос владельца: как у Sony, GoPro и других устройств Linux работал с видео
@@ -502,4 +502,4 @@ UI = Go+Xvfb→YYUV в OSD0 (GR-слой), VLC — программно, дек�
 
 ## Первоисточники
 
-- `<workspace>` — рабочее пространство исследований `Z:\proshivka` (в репозиторий не входит); `<tmp>` — временный каталог рабочей станции `C:\tmp`.
+- `<workspace>` — рабочее пространство исследований [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.ru.md) (в репозиторий не входит); `<tmp>` — временный каталог рабочей станции `C:\tmp`.

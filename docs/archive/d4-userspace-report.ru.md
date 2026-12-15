@@ -2,7 +2,7 @@
 
 [English version](d4-userspace-report.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\isledovania\2026-12-04-video-playback\d4-userspace\REPORT-RU.md, 2026-12-04.
+> Архивный документ. Первоисточник: [`Z:\proshivka\isledovania\2026-12-04-video-playback\d4-userspace\REPORT-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-video-playback/d4-userspace/REPORT-RU.md), 2026-12-04.
 
 
 **Дата:** 2026-12-04. Агент D4 (пользовательский стек, звук, концепция «видеокарты», веб).

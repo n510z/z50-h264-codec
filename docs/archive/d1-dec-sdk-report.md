@@ -2,7 +2,7 @@
 
 [Русская версия](d1-dec-sdk-report.ru.md)
 
-> Archival document. Original: Z:\proshivka\isledovania\2026-12-04-video-playback\d1-dec-sdk\REPORT-RU.md, 2026-12-04.
+> Archival document. Original: [`Z:\proshivka\isledovania\2026-12-04-video-playback\d1-dec-sdk\REPORT-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-video-playback/d1-dec-sdk/REPORT-RU.md), 2026-12-04.
 
 Date: 2026-12-04. Nothing was executed on the camera, nothing was flashed or downloaded; only reading of the sources/the image and local scripts (in `<tmp>\z50-video\d1\`, copies in this folder).
 
@@ -346,4 +346,4 @@ Something similar is already ready for observing stock from a PC: `<workspace>\e
 
 ## Provenance
 
-- `<workspace>` — the research workspace `Z:\proshivka` (not part of the repository); `<tmp>` — the workstation temporary directory `C:\tmp`.
+- `<workspace>` — the research workspace [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.md) (not part of the repository); `<tmp>` — the workstation temporary directory `C:\tmp`.

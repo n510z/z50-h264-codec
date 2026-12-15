@@ -2,7 +2,7 @@
 
 [Русская версия](d4-userspace-report.ru.md)
 
-> Archival document. Original: Z:\proshivka\isledovania\2026-12-04-video-playback\d4-userspace\REPORT-RU.md, 2026-12-04.
+> Archival document. Original: [`Z:\proshivka\isledovania\2026-12-04-video-playback\d4-userspace\REPORT-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-video-playback/d4-userspace/REPORT-RU.md), 2026-12-04.
 
 
 **Date:** 2026-12-04. Assistant D4 (userspace stack, audio, the "video card" concept, web).

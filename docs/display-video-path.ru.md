@@ -75,7 +75,7 @@ DSB → LIBCTL (переключение на VSYNC) → RPGEN ON.
 
 ## Первоисточники
 
-workspace: Z:\proshivka\линукс\out\linux-r98-responsive\src\lcd_sequence.txt (реплей LCD),
-Z:\proshivka\линукс\out\h264-stock-trace\ (SNAKE.NKA, uhd-fixture). Файлы вендорского SDK
+workspace: Z:\proshivka\линукс\out\linux-r98-responsive\src\lcd_sequence.txt (только локально) (реплей LCD),
+[`Z:\proshivka\линукс\out\h264-stock-trace\`](https://github.com/n510z/z50-linux/tree/main/out/h264-stock-trace) (SNAKE.NKA, uhd-fixture). Файлы вендорского SDK
 `fj\disp\src\disp.c`, `__jdsdisp_lch.h` цитируются по зеркалу исходников Nikon SDK в рабочей
 области.

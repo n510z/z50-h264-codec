@@ -116,4 +116,4 @@ the same and the register protocol is ours
 still open.
 ## Provenance
 
-workspace: Z:\proshivka\isledovania\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md (the summary of the emulator-sources research series of 2026-12-04).
+workspace: [`isledovania/2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md) (the summary of the emulator-sources research series of 2026-12-04).

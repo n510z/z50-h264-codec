@@ -113,4 +113,4 @@ I_PCM-копии — 20-40 ч [EST].
 
 ## Первоисточники
 
-workspace: Z:\proshivka\isledovania\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md (итоги серии исследований по источникам эмулятора, 2026-12-04).
+workspace: [`isledovania/2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md) (итоги серии исследований по источникам эмулятора, 2026-12-04).

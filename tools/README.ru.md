@@ -28,7 +28,7 @@ SPS реальной камерной записи.
 
 ## Первоисточники
 
-workspace: Z:\proshivka\линукс\out\h264-stock-trace\ и серия исследований video-playback
+workspace: [`линукс/out/h264-stock-trace`](https://github.com/n510z/z50-linux/tree/main/out/h264-stock-trace) и серия исследований video-playback
 2026-12-04 (скрипты написаны 2026-11…2026-12); выложенные результаты (`xref_codec3.txt`,
 `stage11-sps.json`, `bench_run.txt`) получены из рабочих копий образа прошивки и записи STAGE11,
 которые здесь не публикуются.

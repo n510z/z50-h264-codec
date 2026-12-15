@@ -2,7 +2,7 @@
 
 [Русская версия](d3-sony-others-report.ru.md)
 
-> Archival document. Original: Z:\proshivka\isledovania\2026-12-04-video-playback\d3-sony-others\REPORT-RU.md, 2026-12-04.
+> Archival document. Original: [`Z:\proshivka\isledovania\2026-12-04-video-playback\d3-sony-others\REPORT-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-video-playback/d3-sony-others/REPORT-RU.md), 2026-12-04.
 
 Date: 2026-12-04. The owner's question: how Linux worked with video (the hardware video pipeline) at Sony, GoPro and other devices, and what can be taken for our Linux 6.1 on the Z50 (Milbeaut M-10V, 2xA7 without NEON).
 Markers: **[CAM]** read in local code, **[CODE]** our code/configs, **[SDK]** vendor sources, **[QEMU]** emulator, **[WEB]** web (all URLs opened 2026-12-04), **[HYP]** hypothesis.
@@ -495,4 +495,4 @@ of `m10v_multimedia_server` — the same line as the GR IV `snrtos*@0` + `driver
 
 ## Provenance
 
-- `<workspace>` — the research workspace `Z:\proshivka` (not included in the repository); `<tmp>` — the workstation's temporary directory `C:\tmp`.
+- `<workspace>` — the research workspace [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.md) (not included in the repository); `<tmp>` — the workstation's temporary directory `C:\tmp`.

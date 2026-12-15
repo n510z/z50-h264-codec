@@ -2,7 +2,7 @@
 
 [English version](d2-vendor-linux-report.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\isledovania\2026-12-04-video-playback\d2-vendor-linux\REPORT-RU.md, 2026-12-04.
+> Архивный документ. Первоисточник: [`Z:\proshivka\isledovania\2026-12-04-video-playback\d2-vendor-linux\REPORT-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-video-playback/d2-vendor-linux/REPORT-RU.md), 2026-12-04.
 
 
 Дата: 2026-12-04. Агент D2. Только чтение локальных деревьев `<workspace>\mv10\sources\` + ограниченный веб.
@@ -215,4 +215,4 @@ GR IV (5.15.182): ещё аскетичнее — drivers: `block clk dma i2c mm
 
 ## Первоисточники
 
-- `<workspace>` — рабочее пространство исследований `Z:\proshivka` (в репозиторий не входит).
+- `<workspace>` — рабочее пространство исследований [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.ru.md) (в репозиторий не входит).

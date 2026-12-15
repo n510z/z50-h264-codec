@@ -1,5 +1,26 @@
 # Nikon Z50 H.264 codec (EXPEED 6): encoder/decoder protocol
 
+<!-- quick-start -->
+## Модель H.264 · H.264 model
+
+| Русский | English |
+|---|---|
+| На ПК с Python 3.12 x64 запустите четыре сценария. Оставьте около 3 ГБ свободной ОЗУ. Нужна только стандартная библиотека. | Run four simulations on 64-bit Python 3.12 with about 3 GB of free RAM. Only the standard library is needed. |
+| В журнале модели есть ожидания и сброс счётчиков. В конце контрольного прогона получены 3 зависания на опросах и статус `0x0`. Файл MOV не создаётся. | The model logs waits and counter resets. The reference run ended with 3 polling stalls and status `0x0`. It produces no MOV file. |
+
+**PowerShell · из корня проекта / from the repository root**
+
+```powershell
+py -3.12 -I -B -X utf8 tools/bench_z50.py
+```
+
+**RU** · [Модель](docs/emulation-model.ru.md) · [Протокол](docs/encoder-protocol.ru.md) · [Инструменты](tools/README.ru.md)
+
+**EN** · [Model](docs/emulation-model.md) · [Protocol](docs/encoder-protocol.md) · [Tools](tools/README.md)
+
+[Опыты по теме / Related tests (reports in Russian)](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-video-playback/README.md) · [Все 12 серий / All 12 series](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/README.md)
+<!-- /quick-start -->
+
 > **Update to the early report.** The 2.1 fps figure comes from the early hardware test on December 6–7. After clock setup, submission-to-ready times in two eight-frame tests correspond to 42.1 fps without display. Under Linux on the camera, z50play4k presented 117 frames from a 4K MOV in 5.488 s (21.3 fps) in a short test and 404 in 22.795 s (17.7 fps) in a full pass of the same file. [Measurements and logs](https://github.com/n510z/z50-linux/blob/main/docs/dec2026/4K-PLAYBACK.md)
 
 [Русская версия](README.ru.md)
@@ -154,7 +175,7 @@ repositories and projects listed in the Credits section.
 
 ## Provenance
 
-workspace: Z:\proshivka\isledovania\2026-12-04-video-playback\ (the video-playback and
-emulator-sources research series, parts 0–6 and I–IV); Z:\proshivka\zf-research\STAGE11-RECORDING-HARDWARE-RU.md
+workspace: [`isledovania/2026-12-04-video-playback`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-video-playback/README.md) (the video-playback and
+emulator-sources research series, parts 0–6 and I–IV); [`Z:\proshivka\zf-research\STAGE11-RECORDING-HARDWARE-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/zf-research/STAGE11-RECORDING-HARDWARE-RU.md)
 (STAGE11); Z:\proshivka\линукс\out\h264-stock-trace\uhd-fixture\ (the fixture); decompilation
 and disassembly of the z50-eg-stock.bin image (SHA-256 `57e834fa…d30fc1`).

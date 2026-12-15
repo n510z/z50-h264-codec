@@ -28,7 +28,7 @@ The [`research/`](research/README.md) sub-folder holds the supporting scripts of
 
 ## Provenance
 
-workspace: Z:\proshivka\линукс\out\h264-stock-trace\ and the 2026-12-04 video-playback research
+workspace: [`линукс/out/h264-stock-trace`](https://github.com/n510z/z50-linux/tree/main/out/h264-stock-trace) and the 2026-12-04 video-playback research
 series (scripts written 2026-11…2026-12); the committed results (`xref_codec3.txt`,
 `stage11-sps.json`, `bench_run.txt`) were produced from the workspace copies of the firmware
 image and the STAGE11 recording, which are not published here.

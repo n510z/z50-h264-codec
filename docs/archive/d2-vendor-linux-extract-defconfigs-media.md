@@ -43,4 +43,4 @@ In all 4 vendor Linux configurations on the M10V:
 
 ## Provenance
 
-- `<workspace>` — the research workspace `Z:\proshivka` (not part of the repository).
+- `<workspace>` — the research workspace [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.md) (not part of the repository).

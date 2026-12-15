@@ -68,4 +68,4 @@ EG C 2.60 и читает кольцо прерываний H.264 (0xC1D44808 + 
 воспроизведения; проверен на сохранённом образе [STATIC].
 ## Первоисточники
 
-workspace: Z:\proshivka\isledovania\2026-12-04-video-playback\d1-dec-sdk\REPORT-RU.md (отчёт под-исследования D1, Часть I §8); Z:\proshivka\линукс\nka\lcdref.c (щуп, по которому взята схема формата).
+workspace: [`isledovania/2026-12-04-video-playback/d1-dec-sdk/REPORT-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-video-playback/d1-dec-sdk/REPORT-RU.md) (отчёт под-исследования D1, Часть I §8); [`линукс/nka/lcdref.c`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/nka/lcdref.c) (щуп, по которому взята схема формата).

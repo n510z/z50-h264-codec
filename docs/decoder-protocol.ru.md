@@ -161,4 +161,4 @@ Wi-Fi SDIO 201. Прошивка использует INTID = SPI + 32.
 - Смысл «FELST» (0xBD0-0xBE0) — не расшифрован.
 ## Первоисточники
 
-workspace: Z:\proshivka\isledovania\2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md (итоги серии исследований video-playback, Часть I дословно); Z:\proshivka\mv10\evidence\irq-name-table-z50-z6-z30.txt (таблица имён прерываний).
+workspace: [`isledovania/2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md) (итоги серии исследований video-playback, Часть I дословно); [`mv10/evidence/irq-name-table-z50-z6-z30.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/irq-name-table-z50-z6-z30.txt) (таблица имён прерываний).

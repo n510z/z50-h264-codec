@@ -2,7 +2,7 @@
 
 [English version](d1-dec-sdk-report.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\isledovania\2026-12-04-video-playback\d1-dec-sdk\REPORT-RU.md, 2026-12-04.
+> Архивный документ. Первоисточник: [`Z:\proshivka\isledovania\2026-12-04-video-playback\d1-dec-sdk\REPORT-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-video-playback/d1-dec-sdk/REPORT-RU.md), 2026-12-04.
 
 
 Дата: 2026-12-04. Ничего на камере не выполнялось, ничего не прошивалось и не скачивалось; только чтение исходников/образа и локальные скрипты (в `<tmp>\z50-video\d1\`, копии в этой папке).
@@ -347,4 +347,4 @@ EG-декодер = тонкий слой над блоком: подать ка
 
 ## Первоисточники
 
-- `<workspace>` — рабочее пространство исследований `Z:\proshivka` (в репозиторий не входит); `<tmp>` — временный каталог рабочей станции `C:\tmp`.
+- `<workspace>` — рабочее пространство исследований [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.ru.md) (в репозиторий не входит); `<tmp>` — временный каталог рабочей станции `C:\tmp`.

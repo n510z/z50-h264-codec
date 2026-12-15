@@ -69,4 +69,4 @@ signatures against EG C 2.60 and reads the H.264 interrupt ring (0xC1D44808 + in
 stock playback; verified against the saved image [STATIC].
 ## Provenance
 
-workspace: Z:\proshivka\isledovania\2026-12-04-video-playback\d1-dec-sdk\REPORT-RU.md (the D1 sub-investigation report, Part I §8); Z:\proshivka\линукс\nka\lcdref.c (the probe the format follows).
+workspace: [`isledovania/2026-12-04-video-playback/d1-dec-sdk/REPORT-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-video-playback/d1-dec-sdk/REPORT-RU.md) (the D1 sub-investigation report, Part I §8); [`линукс/nka/lcdref.c`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/nka/lcdref.c) (the probe the format follows).

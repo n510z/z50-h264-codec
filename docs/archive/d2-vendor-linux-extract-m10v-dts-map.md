@@ -95,4 +95,4 @@ Conclusion: the Z50 = the M10V family (the SC2000A class), but with absolute bas
 
 ## Provenance
 
-- `<workspace>` — the research workspace `Z:\proshivka` (not part of the repository).
+- `<workspace>` — the research workspace [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.md) (not part of the repository).

@@ -164,4 +164,4 @@
   не закладывать в план).
 ## Первоисточники
 
-workspace: Z:\proshivka\zf-research\STAGE11-RECORDING-HARDWARE-RU.md (тест живой записи STAGE11, 2026-11-13).
+workspace: [`zf-research/STAGE11-RECORDING-HARDWARE-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/zf-research/STAGE11-RECORDING-HARDWARE-RU.md) (тест живой записи STAGE11, 2026-11-13).

@@ -2,7 +2,7 @@
 
 [Русская версия](d2-vendor-linux-report.ru.md)
 
-> Archival document. Original: Z:\proshivka\isledovania\2026-12-04-video-playback\d2-vendor-linux\REPORT-RU.md, 2026-12-04.
+> Archival document. Original: [`Z:\proshivka\isledovania\2026-12-04-video-playback\d2-vendor-linux\REPORT-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-video-playback/d2-vendor-linux/REPORT-RU.md), 2026-12-04.
 
 Date: 2026-12-04. Assistant D2. Read-only of the local trees `<workspace>\mv10\sources\` + limited web.
 Tags: [CAM] camera, [CODE] our code/configs, [SDK] vendor sources (path+line), [HYP] hypothesis, [WEB] web (URL).
@@ -214,4 +214,4 @@ The practical combination for the "YouTube on the camera" goal: our VLC/WebKit (
 
 ## Provenance
 
-- `<workspace>` — the research workspace `Z:\proshivka` (not included in the repository).
+- `<workspace>` — the research workspace [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.md) (not included in the repository).
